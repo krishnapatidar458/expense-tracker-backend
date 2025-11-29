@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Auth-Service
+
+server:
+  port: 8081
+
+datasource:
+  url:localhost:3302/
